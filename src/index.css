@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+@theme {
+  --color-teal-500: #14b8a6;
+  --color-teal-600: #0d9488;
+  --color-blue-500: #3b82f6;
+  --color-blue-600: #2563eb;
+  --color-slate-900: #0f172a;
+  --color-slate-800: #1e293b;
+  --font-sans: 'Inter', sans-serif;
+}
